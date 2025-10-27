@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Government Services Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <div class="top-nav">
+        <div class="container">
+            <div class="top-nav-content">
+                <a href="#main-content" class="skip-link">Skip to main content</a>
+                <div class="font-controls">
+                    <button class="font-btn" onclick="changeFontSize('decrease')">-A</button>
+                    <button class="font-btn" onclick="changeFontSize('normal')">A</button>
+                    <button class="font-btn" onclick="changeFontSize('increase')">+A</button>
+                    <button class="contrast-btn" onclick="toggleContrast()">🌓</button>
+                    <a href="#" class="lang-link">हिन्दी</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Emblem_of_India.svg/100px-Emblem_of_India.svg.png" alt="Government of India" class="emblem">
+                    <div class="header-text">
+                        <h1>NATIONAL GOVERNMENT SERVICES PORTAL</h1>
+                        <p>Find Government Services Faster</p>
+                    </div>
+                </div>
+                <div class="india-logo">
+                    <p>an initiative under</p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/India.gov.in_logo.svg/200px-India.gov.in_logo.svg.png" alt="India.gov.in">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <div class="search-icon"><img src="https://png.pngtree.com/png-vector/20190115/ourmid/pngtree-vector-search-icon-png-image_320926.jpg" alt="Search"></div>
+                <div class="search-content">
+                    <label for="search-input">Search a<br>GOVERNMENT SERVICE</label>
+                </div>
+                <input type="text" id="search-input" placeholder="Type Keyword" class="search-input">
+                <button class="search-btn"><img src="https://png.pngtree.com/png-vector/20190115/ourmid/pngtree-vector-search-icon-png-image_320926.jpg" alt="Search"></button>
+            </div>
+            <a href="advanced-search.html" class="advanced-search">Advanced<br>Search</a>
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="#">Home</a> » <a href="#">Services</a> » <span>Gujarat</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <h2 class="sidebar-title">Services related to</h2>
+                    <ul class="state-list">
+                        <li class="active"><a href="#">Gujarat (3013)</a></li>
+                        <li><a href="#">Andhra Pradesh (1366)</a></li>
+                        <li><a href="#">Haryana (993)</a></li>
+                        <li><a href="#">Madhya Pradesh (967)</a></li>
+                        <li><a href="#">Telangana (701)</a></li>
+                        <li><a href="#">Kerala (590)</a></li>
+                        <li><a href="#">Maharashtra (524)</a></li>
+                        <li><a href="#">Karnataka (470)</a></li>
+                        <li><a href="#">Assam (397)</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Services List -->
+                <section class="services-section">
+                    <div class="services-header">
+                        <h1>Gujarat</h1>
+                        <div class="filter-buttons">
+                            <span>Show</span>
+                            <button class="filter-btn active">Recent</button>
+                            <button class="filter-btn">Popular</button>
+                        </div>
+                    </div>
+                    <p class="service-count">3013 services</p>
+
+                    <!-- Service Card 1 -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <a href="service-detail.html">Senior Citizen Registration</a>
+                        </h3>
+                        <div class="service-meta">
+                            <span class="status-badge online">● Fully Online</span>
+                            <span class="rating">★★★★☆</span>
+                        </div>
+                        <p class="service-description">
+                            Senior Citizen can register himself/herself by using Home Department Citizen Portal
+                        </p>
+                        <div class="service-footer">
+                            <span class="registration-tag">Registration required</span>
+                            <a href="service-detail.html" class="more-link">⊕ More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service Card 2 -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <a href="service-detail.html">Online application of Caste Certificate</a>
+                        </h3>
+                        <div class="service-meta">
+                            <span class="status-badge online">● Fully Online</span>
+                            <span class="rating">★★★★☆</span>
+                        </div>
+                        <p class="service-description">
+                            The government of Gujarat allows its citizen to apply for Caste Certificate through 'Digital Gujarat' Portal. Citizen can apply online at all the time.
+                        </p>
+                        <div class="service-footer">
+                            <span class="registration-tag">Registration required</span>
+                            <a href="#" class="more-link">⊕ More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service Card 3 -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <a href="service-detail.html">Birth Certificate Application</a>
+                        </h3>
+                        <div class="service-meta">
+                            <span class="status-badge online">● Fully Online</span>
+                            <span class="rating">★★★★★</span>
+                        </div>
+                        <p class="service-description">
+                            Apply for birth certificate online through the official government portal. Quick and easy process with digital verification.
+                        </p>
+                        <div class="service-footer">
+                            <span class="registration-tag">Registration required</span>
+                            <a href="#" class="more-link">⊕ More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service Card 4 -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <a href="service-detail.html">Ration Card Services</a>
+                        </h3>
+                        <div class="service-meta">
+                            <span class="status-badge online">● Fully Online</span>
+                            <span class="rating">★★★★☆</span>
+                        </div>
+                        <p class="service-description">
+                            Apply for new ration card, update existing details, or check status of your application online.
+                        </p>
+                        <div class="service-footer">
+                            <span class="registration-tag">Registration required</span>
+                            <a href="#" class="more-link">⊕ More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service Card 5 -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <a href="service-detail.html">Property Tax Payment</a>
+                        </h3>
+                        <div class="service-meta">
+                            <span class="status-badge online">● Fully Online</span>
+                            <span class="rating">★★★★★</span>
+                        </div>
+                        <p class="service-description">
+                            Pay your property tax online with ease. View pending dues, payment history, and download receipts instantly.
+                        </p>
+                        <div class="service-footer">
+                            <span class="registration-tag">Registration required</span>
+                            <a href="#" class="more-link">⊕ More</a>
+                        </div>
+                    </article>
+
+                    <!-- Service Card 6 -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <a href="service-detail.html">Driving License Application</a>
+                        </h3>
+                        <div class="service-meta">
+                            <span class="status-badge online">● Fully Online</span>
+                            <span class="rating">★★★★☆</span>
+                        </div>
+                        <p class="service-description">
+                            Apply for new driving license, renew existing license, or update your details through the online portal.
+                        </p>
+                        <div class="service-footer">
+                            <span class="registration-tag">Registration required</span>
+                            <a href="#" class="more-link">⊕ More</a>
+                        </div>
+                    </article>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 National Government Services Portal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="accessibility.html">Accessibility</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.cjs"></script>
+</body>
+</html>

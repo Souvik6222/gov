@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior Citizen Registration - National Government Services Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <div class="top-nav">
+        <div class="container">
+            <div class="top-nav-content">
+                <a href="#main-content" class="skip-link">Skip to main content</a>
+                <div class="font-controls">
+                    <button class="font-btn" onclick="changeFontSize('decrease')">-A</button>
+                    <button class="font-btn" onclick="changeFontSize('normal')">A</button>
+                    <button class="font-btn" onclick="changeFontSize('increase')">+A</button>
+                    <button class="contrast-btn" onclick="toggleContrast()">🌓</button>
+                    <a href="#" class="lang-link">हिन्दी</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Emblem_of_India.svg/100px-Emblem_of_India.svg.png" alt="Government of India" class="emblem">
+                    <div class="header-text">
+                        <h1>NATIONAL GOVERNMENT SERVICES PORTAL</h1>
+                        <p>Find Government Services Faster</p>
+                    </div>
+                </div>
+                <div class="india-logo">
+                    <p>an initiative under</p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/India.gov.in_logo.svg/200px-India.gov.in_logo.svg.png" alt="India.gov.in">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <div class="search-icon"><img src="https://png.pngtree.com/png-vector/20190115/ourmid/pngtree-vector-search-icon-png-image_320926.jpg" alt="Search"></div>
+                <div class="search-content">
+                    <label for="search-input">Search a<br>GOVERNMENT SERVICE</label>
+                </div>
+                <input type="text" id="search-input" placeholder="Type Keyword" class="search-input">
+                <button class="search-btn"><img src="https://png.pngtree.com/png-vector/20190115/ourmid/pngtree-vector-search-icon-png-image_320926.jpg" alt="Search"></button>
+            </div>
+            <a href="advanced-search.html" class="advanced-search">Advanced<br>Search</a>
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> » <a href="index.html">Services</a> » <a href="index.html">Gujarat</a> » <span>Senior Citizen Registration</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            <div class="services-section" style="max-width: 900px; margin: 0 auto;">
+                <h1 style="color: var(--primary-blue); margin-bottom: 20px;">Senior Citizen Registration</h1>
+                
+                <div style="margin-bottom: 25px;">
+                    <div class="service-meta" style="margin-bottom: 15px;">
+                        <span class="status-badge online">● Fully Online</span>
+                        <span class="rating">★★★★☆</span>
+                    </div>
+                    <p style="color: var(--text-light); font-size: 14px;">Department: Home Department, Gujarat</p>
+                </div>
+
+                <section style="margin-bottom: 30px;">
+                    <h2 style="font-size: 20px; color: var(--text-dark); margin-bottom: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">Service Overview</h2>
+                    <p style="line-height: 1.8; color: var(--text-dark);">
+                        Senior Citizens can register themselves using the Home Department Citizen Portal. This service allows elderly citizens of Gujarat to register for various government schemes and benefits designed specifically for senior citizens.
+                    </p>
+                </section>
+
+                <section style="margin-bottom: 30px;">
+                    <h2 style="font-size: 20px; color: var(--text-dark); margin-bottom: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">Eligibility Criteria</h2>
+                    <ul style="line-height: 1.8; color: var(--text-dark); padding-left: 20px;">
+                        <li>Applicant must be 60 years or above</li>
+                        <li>Must be a resident of Gujarat</li>
+                        <li>Valid Aadhaar card is mandatory</li>
+                        <li>Mobile number for OTP verification</li>
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 30px;">
+                    <h2 style="font-size: 20px; color: var(--text-dark); margin-bottom: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">Required Documents</h2>
+                    <ul style="line-height: 1.8; color: var(--text-dark); padding-left: 20px;">
+                        <li>Aadhaar Card (mandatory)</li>
+                        <li>Age Proof (Birth Certificate, School Certificate, etc.)</li>
+                        <li>Address Proof (Electricity Bill, Ration Card, etc.)</li>
+                        <li>Recent Passport Size Photograph</li>
+                        <li>Bank Account Details (for direct benefit transfer)</li>
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 30px;">
+                    <h2 style="font-size: 20px; color: var(--text-dark); margin-bottom: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">Application Process</h2>
+                    <ol style="line-height: 1.8; color: var(--text-dark); padding-left: 20px;">
+                        <li>Visit the official Gujarat Home Department Portal</li>
+                        <li>Click on "Senior Citizen Registration"</li>
+                        <li>Fill in personal details (Name, Date of Birth, Address)</li>
+                        <li>Upload required documents</li>
+                        <li>Verify mobile number via OTP</li>
+                        <li>Submit the application</li>
+                        <li>Note down the application reference number</li>
+                    </ol>
+                </section>
+
+                <section style="margin-bottom: 30px;">
+                    <h2 style="font-size: 20px; color: var(--text-dark); margin-bottom: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">Processing Time</h2>
+                    <p style="line-height: 1.8; color: var(--text-dark);">
+                        <strong>7-10 working days</strong> from the date of application submission. You will receive an SMS notification once your registration is approved.
+                    </p>
+                </section>
+
+                <section style="margin-bottom: 30px;">
+                    <h2 style="font-size: 20px; color: var(--text-dark); margin-bottom: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">Fees</h2>
+                    <p style="line-height: 1.8; color: var(--text-dark);">
+                        <strong>No fees applicable</strong> - This is a free service provided by the Government of Gujarat.
+                    </p>
+                </section>
+
+                <section style="margin-bottom: 30px;">
+                    <h2 style="font-size: 20px; color: var(--text-dark); margin-bottom: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">Contact Information</h2>
+                    <p style="line-height: 1.8; color: var(--text-dark);">
+                        <strong>Helpline:</strong> 1800-233-5500 (Toll Free)<br>
+                        <strong>Email:</strong> support@digitalgujarat.gov.in<br>
+                        <strong>Office Hours:</strong> Monday to Friday, 10:00 AM - 6:00 PM
+                    </p>
+                </section>
+
+                <div style="display: flex; gap: 15px; margin-top: 30px; flex-wrap: wrap;">
+                    <a href="login.html" style="background-color: var(--light-blue); color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: 600; display: inline-block;">Apply Now</a>
+                    <a href="index.html" style="background-color: var(--text-light); color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: 600; display: inline-block;">Back to Services</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 National Government Services Portal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="accessibility.html">Accessibility</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.cjs"></script>
+</body>
+</html>

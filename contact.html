@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - National Government Services Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <div class="top-nav">
+        <div class="container">
+            <div class="top-nav-content">
+                <a href="#main-content" class="skip-link">Skip to main content</a>
+                <div class="font-controls">
+                    <button class="font-btn" onclick="changeFontSize('decrease')">-A</button>
+                    <button class="font-btn" onclick="changeFontSize('normal')">A</button>
+                    <button class="font-btn" onclick="changeFontSize('increase')">+A</button>
+                    <button class="contrast-btn" onclick="toggleContrast()">🌓</button>
+                    <a href="#" class="lang-link">हिन्दी</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Emblem_of_India.svg/100px-Emblem_of_India.svg.png" alt="Government of India" class="emblem">
+                    <div class="header-text">
+                        <h1>NATIONAL GOVERNMENT SERVICES PORTAL</h1>
+                        <p>Find Government Services Faster</p>
+                    </div>
+                </div>
+                <div class="india-logo">
+                    <p>an initiative under</p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/India.gov.in_logo.svg/200px-India.gov.in_logo.svg.png" alt="India.gov.in">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> » <span>Contact Us</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; max-width: 1100px; margin: 0 auto;">
+                
+                <!-- Contact Form -->
+                <div class="services-section">
+                    <h1 style="color: var(--primary-blue); margin-bottom: 20px;">Get in Touch</h1>
+                    <p style="color: var(--text-light); margin-bottom: 25px;">Have questions? We're here to help!</p>
+                    
+                    <form style="display: flex; flex-direction: column; gap: 18px;">
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Full Name *</label>
+                            <input type="text" placeholder="Enter your name" required style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Email Address *</label>
+                            <input type="email" placeholder="your.email@example.com" required style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Phone Number</label>
+                            <input type="tel" placeholder="10-digit mobile number" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Subject *</label>
+                            <select required style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="service">Service Related</option>
+                                <option value="feedback">Feedback/Suggestions</option>
+                                <option value="complaint">Complaint</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Message *</label>
+                            <textarea placeholder="Type your message here..." required rows="5" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px; resize: vertical;"></textarea>
+                        </div>
+
+                        <button type="submit" style="background-color: var(--light-blue); color: white; padding: 14px; border: none; border-radius: 5px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 10px;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <div class="services-section" style="margin-bottom: 25px;">
+                        <h2 style="color: var(--primary-blue); margin-bottom: 20px;">Contact Information</h2>
+                        
+                        <div style="display: flex; flex-direction: column; gap: 20px;">
+                            <div style="display: flex; gap: 15px;">
+                                <div style="font-size: 24px; color: var(--light-blue);">📞</div>
+                                <div>
+                                    <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 5px;">Helpline</h3>
+                                    <p style="color: var(--text-light); font-size: 14px;">1800-233-5500 (Toll Free)</p>
+                                    <p style="color: var(--text-light); font-size: 14px;">+91-11-2345-6789</p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; gap: 15px;">
+                                <div style="font-size: 24px; color: var(--light-blue);">✉️</div>
+                                <div>
+                                    <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 5px;">Email</h3>
+                                    <p style="color: var(--text-light); font-size: 14px;">support@ngsp.gov.in</p>
+                                    <p style="color: var(--text-light); font-size: 14px;">grievance@ngsp.gov.in</p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; gap: 15px;">
+                                <div style="font-size: 24px; color: var(--light-blue);">📍</div>
+                                <div>
+                                    <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 5px;">Address</h3>
+                                    <p style="color: var(--text-light); font-size: 14px;">
+                                        National Government Services Portal<br>
+                                        Ministry of Electronics & IT<br>
+                                        Electronics Niketan, CGO Complex<br>
+                                        New Delhi - 110003, India
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; gap: 15px;">
+                                <div style="font-size: 24px; color: var(--light-blue);">🕒</div>
+                                <div>
+                                    <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 5px;">Office Hours</h3>
+                                    <p style="color: var(--text-light); font-size: 14px;">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                    <p style="color: var(--text-light); font-size: 14px;">Saturday: 9:00 AM - 1:00 PM</p>
+                                    <p style="color: var(--text-light); font-size: 14px;">Sunday & Holidays: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="services-section">
+                        <h2 style="color: var(--primary-blue); margin-bottom: 15px;">Quick Links</h2>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;">
+                                <a href="index.html" style="color: var(--light-blue); text-decoration: none; font-size: 14px;">→ Browse Services</a>
+                            </li>
+                            <li style="margin-bottom: 10px;">
+                                <a href="login.html" style="color: var(--light-blue); text-decoration: none; font-size: 14px;">→ Login / Register</a>
+                            </li>
+                            <li style="margin-bottom: 10px;">
+                                <a href="advanced-search.html" style="color: var(--light-blue); text-decoration: none; font-size: 14px;">→ Advanced Search</a>
+                            </li>
+                            <li style="margin-bottom: 10px;">
+                                <a href="#" style="color: var(--light-blue); text-decoration: none; font-size: 14px;">→ FAQs</a>
+                            </li>
+                            <li style="margin-bottom: 10px;">
+                                <a href="#" style="color: var(--light-blue); text-decoration: none; font-size: 14px;">→ User Guide</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="services-section" style="max-width: 1100px; margin: 40px auto 0;">
+                <h2 style="color: var(--primary-blue); margin-bottom: 20px;">Frequently Asked Questions</h2>
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <details style="border: 1px solid var(--border-color); padding: 15px; border-radius: 5px;">
+                        <summary style="font-weight: 600; cursor: pointer; color: var(--text-dark);">How do I track my application status?</summary>
+                        <p style="margin-top: 10px; color: var(--text-light); font-size: 14px;">Login to your account and navigate to "My Applications" section to track all your service applications in real-time.</p>
+                    </details>
+                    <details style="border: 1px solid var(--border-color); padding: 15px; border-radius: 5px;">
+                        <summary style="font-weight: 600; cursor: pointer; color: var(--text-dark);">What documents are required for registration?</summary>
+                        <p style="margin-top: 10px; color: var(--text-light); font-size: 14px;">You need a valid mobile number, email address, and Aadhaar card for registration. Additional documents may be required for specific services.</p>
+                    </details>
+                    <details style="border: 1px solid var(--border-color); padding: 15px; border-radius: 5px;">
+                        <summary style="font-weight: 600; cursor: pointer; color: var(--text-dark);">How long does it take to process applications?</summary>
+                        <p style="margin-top: 10px; color: var(--text-light); font-size: 14px;">Processing time varies by service. Most applications are processed within 7-15 working days. Check the specific service page for exact timelines.</p>
+                    </details>
+                    <details style="border: 1px solid var(--border-color); padding: 15px; border-radius: 5px;">
+                        <summary style="font-weight: 600; cursor: pointer; color: var(--text-dark);">Is there a fee for using this portal?</summary>
+                        <p style="margin-top: 10px; color: var(--text-light); font-size: 14px;">The portal is free to use. However, individual services may have application fees as per government regulations.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 National Government Services Portal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="accessibility.html">Accessibility</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.cjs"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - National Government Services Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <div class="top-nav">
+        <div class="container">
+            <div class="top-nav-content">
+                <a href="#main-content" class="skip-link">Skip to main content</a>
+                <div class="font-controls">
+                    <button class="font-btn" onclick="changeFontSize('decrease')">-A</button>
+                    <button class="font-btn" onclick="changeFontSize('normal')">A</button>
+                    <button class="font-btn" onclick="changeFontSize('increase')">+A</button>
+                    <button class="contrast-btn" onclick="toggleContrast()">🌓</button>
+                    <a href="#" class="lang-link">हिन्दी</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Emblem_of_India.svg/100px-Emblem_of_India.svg.png" alt="Government of India" class="emblem">
+                    <div class="header-text">
+                        <h1>NATIONAL GOVERNMENT SERVICES PORTAL</h1>
+                        <p>Find Government Services Faster</p>
+                    </div>
+                </div>
+                <div class="india-logo">
+                    <p>an initiative under</p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/India.gov.in_logo.svg/200px-India.gov.in_logo.svg.png" alt="India.gov.in">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> » <span>Login</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 1000px; margin: 0 auto;">
+                
+                <!-- Login Section -->
+                <div class="services-section">
+                    <h1 style="color: var(--primary-blue); margin-bottom: 20px; font-size: 26px;">Login to Your Account</h1>
+                    <p style="color: var(--text-light); margin-bottom: 25px;">Access government services with your registered account</p>
+                    
+                    <form style="display: flex; flex-direction: column; gap: 20px;">
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Mobile Number / Email</label>
+                            <input type="text" placeholder="Enter your mobile number or email" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Password</label>
+                            <input type="password" placeholder="Enter your password" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <label style="display: flex; align-items: center; gap: 8px;">
+                                <input type="checkbox" name="remember">
+                                <span style="font-size: 14px;">Remember me</span>
+                            </label>
+                            <a href="#" style="color: var(--light-blue); text-decoration: none; font-size: 14px;">Forgot Password?</a>
+                        </div>
+
+                        <button type="submit" style="background-color: var(--light-blue); color: white; padding: 14px; border: none; border-radius: 5px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 10px;">Login</button>
+
+                        <div style="text-align: center; margin-top: 10px;">
+                            <p style="font-size: 14px; color: var(--text-light);">Or login with</p>
+                            <div style="display: flex; gap: 10px; margin-top: 15px;">
+                                <button type="button" style="flex: 1; background-color: white; color: var(--text-dark); padding: 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 14px; cursor: pointer;">Aadhaar OTP</button>
+                                <button type="button" style="flex: 1; background-color: white; color: var(--text-dark); padding: 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 14px; cursor: pointer;">DigiLocker</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Registration Section -->
+                <div class="services-section">
+                    <h1 style="color: var(--primary-blue); margin-bottom: 20px; font-size: 26px;">New User? Register</h1>
+                    <p style="color: var(--text-light); margin-bottom: 25px;">Create an account to access all government services</p>
+                    
+                    <form style="display: flex; flex-direction: column; gap: 20px;">
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Full Name</label>
+                            <input type="text" placeholder="Enter your full name" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Mobile Number</label>
+                            <input type="tel" placeholder="Enter 10-digit mobile number" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Email Address</label>
+                            <input type="email" placeholder="Enter your email" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Create Password</label>
+                            <input type="password" placeholder="Minimum 8 characters" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                        </div>
+
+                        <div>
+                            <label style="display: flex; align-items: start; gap: 8px; font-size: 14px;">
+                                <input type="checkbox" name="terms" style="margin-top: 4px;">
+                                <span>I agree to the <a href="terms.html" style="color: var(--light-blue);">Terms & Conditions</a> and <a href="privacy.html" style="color: var(--light-blue);">Privacy Policy</a></span>
+                            </label>
+                        </div>
+
+                        <button type="submit" style="background-color: #10b981; color: white; padding: 14px; border: none; border-radius: 5px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 10px;">Create Account</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Benefits Section -->
+            <div class="services-section" style="max-width: 1000px; margin: 40px auto 0;">
+                <h2 style="color: var(--primary-blue); margin-bottom: 20px; text-align: center;">Benefits of Registration</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                    <div style="text-align: center; padding: 20px;">
+                        <div style="font-size: 40px; margin-bottom: 10px;">📋</div>
+                        <h3 style="font-size: 16px; margin-bottom: 8px;">Track Applications</h3>
+                        <p style="font-size: 14px; color: var(--text-light);">Monitor status of all your service applications in one place</p>
+                    </div>
+                    <div style="text-align: center; padding: 20px;">
+                        <div style="font-size: 40px; margin-bottom: 10px;">⚡</div>
+                        <h3 style="font-size: 16px; margin-bottom: 8px;">Quick Apply</h3>
+                        <p style="font-size: 14px; color: var(--text-light);">Save time with pre-filled forms and saved documents</p>
+                    </div>
+                    <div style="text-align: center; padding: 20px;">
+                        <div style="font-size: 40px; margin-bottom: 10px;">🔔</div>
+                        <h3 style="font-size: 16px; margin-bottom: 8px;">Get Notifications</h3>
+                        <p style="font-size: 14px; color: var(--text-light);">Receive updates about new services and application status</p>
+                    </div>
+                    <div style="text-align: center; padding: 20px;">
+                        <div style="font-size: 40px; margin-bottom: 10px;">🔒</div>
+                        <h3 style="font-size: 16px; margin-bottom: 8px;">Secure Access</h3>
+                        <p style="font-size: 14px; color: var(--text-light);">Your data is protected with government-grade security</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 National Government Services Portal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="accessibility.html">Accessibility</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.cjs"></script>
+</body>
+</html>

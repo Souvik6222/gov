@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Search - National Government Services Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <div class="top-nav">
+        <div class="container">
+            <div class="top-nav-content">
+                <a href="#main-content" class="skip-link">Skip to main content</a>
+                <div class="font-controls">
+                    <button class="font-btn" onclick="changeFontSize('decrease')">-A</button>
+                    <button class="font-btn" onclick="changeFontSize('normal')">A</button>
+                    <button class="font-btn" onclick="changeFontSize('increase')">+A</button>
+                    <button class="contrast-btn" onclick="toggleContrast()">🌓</button>
+                    <a href="#" class="lang-link">हिन्दी</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Emblem_of_India.svg/100px-Emblem_of_India.svg.png" alt="Government of India" class="emblem">
+                    <div class="header-text">
+                        <h1>NATIONAL GOVERNMENT SERVICES PORTAL</h1>
+                        <p>Find Government Services Faster</p>
+                    </div>
+                </div>
+                <div class="india-logo">
+                    <p>an initiative under</p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/India.gov.in_logo.svg/200px-India.gov.in_logo.svg.png" alt="India.gov.in">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> » <span>Advanced Search</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <div class="container">
+            <div class="services-section" style="max-width: 800px; margin: 0 auto;">
+                <h1 style="color: var(--primary-blue); margin-bottom: 25px;">Advanced Search</h1>
+                
+                <form style="display: flex; flex-direction: column; gap: 20px;">
+                    <div>
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Service Name or Keyword</label>
+                        <input type="text" placeholder="Enter service name or keyword" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                    </div>
+
+                    <div>
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">State/UT</label>
+                        <select style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                            <option value="">Select State/UT</option>
+                            <option value="gujarat">Gujarat</option>
+                            <option value="andhra">Andhra Pradesh</option>
+                            <option value="haryana">Haryana</option>
+                            <option value="madhya">Madhya Pradesh</option>
+                            <option value="telangana">Telangana</option>
+                            <option value="kerala">Kerala</option>
+                            <option value="maharashtra">Maharashtra</option>
+                            <option value="karnataka">Karnataka</option>
+                            <option value="assam">Assam</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Category</label>
+                        <select style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                            <option value="">Select Category</option>
+                            <option value="certificates">Certificates</option>
+                            <option value="licenses">Licenses & Permits</option>
+                            <option value="welfare">Welfare Schemes</option>
+                            <option value="tax">Tax & Revenue</option>
+                            <option value="education">Education</option>
+                            <option value="health">Health</option>
+                            <option value="agriculture">Agriculture</option>
+                            <option value="employment">Employment</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Department</label>
+                        <select style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                            <option value="">Select Department</option>
+                            <option value="home">Home Department</option>
+                            <option value="revenue">Revenue Department</option>
+                            <option value="transport">Transport Department</option>
+                            <option value="education">Education Department</option>
+                            <option value="health">Health Department</option>
+                            <option value="agriculture">Agriculture Department</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Service Type</label>
+                        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                            <label style="display: flex; align-items: center; gap: 8px;">
+                                <input type="checkbox" name="online" value="online">
+                                <span>Fully Online</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px;">
+                                <input type="checkbox" name="partial" value="partial">
+                                <span>Partially Online</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px;">
+                                <input type="checkbox" name="offline" value="offline">
+                                <span>Offline</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--text-dark);">Target Audience</label>
+                        <select style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 15px;">
+                            <option value="">Select Target Audience</option>
+                            <option value="all">All Citizens</option>
+                            <option value="senior">Senior Citizens</option>
+                            <option value="women">Women</option>
+                            <option value="students">Students</option>
+                            <option value="farmers">Farmers</option>
+                            <option value="business">Business Owners</option>
+                            <option value="disabled">Persons with Disabilities</option>
+                        </select>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; margin-top: 20px; flex-wrap: wrap;">
+                        <button type="submit" style="background-color: var(--light-blue); color: white; padding: 12px 40px; border: none; border-radius: 5px; font-size: 16px; font-weight: 600; cursor: pointer;">Search Services</button>
+                        <button type="reset" style="background-color: var(--text-light); color: white; padding: 12px 40px; border: none; border-radius: 5px; font-size: 16px; font-weight: 600; cursor: pointer;">Reset Filters</button>
+                        <a href="index.html" style="background-color: transparent; color: var(--light-blue); padding: 12px 40px; border: 2px solid var(--light-blue); border-radius: 5px; font-size: 16px; font-weight: 600; text-decoration: none; display: inline-block;">Back to Home</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 National Government Services Portal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="accessibility.html">Accessibility</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.cjs"></script>
+</body>
+</html>
